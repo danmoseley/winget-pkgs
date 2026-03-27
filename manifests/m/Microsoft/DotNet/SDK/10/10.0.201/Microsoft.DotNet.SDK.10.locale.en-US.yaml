@@ -9,7 +9,7 @@ PackageName: Microsoft .NET SDK 10.0
 PackageUrl: https://dotnet.microsoft.com
 License: MIT
 ShortDescription: .NET is a free, cross-platform, open-source developer platform for building many different types of applications.
-Moniker: dotnet-sdk-10
+Moniker: dotnet
 Tags:
 - .NET
 - .NET Core
